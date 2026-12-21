@@ -1,0 +1,38 @@
+# ============================================
+#  .gitignore para proyectos KiCad
+#  Va en la raíz del repositorio y sirve para
+#  todos los ejercicios (01_Conceptos, 02_..., etc.)
+# ============================================
+
+# --- Copias de seguridad automáticas de KiCad ---
+*-backups/
+*.bak
+*.bck
+*-bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*~
+_autosave-*
+\#auto_saved_files#
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+
+# --- Ficheros de bloqueo (proyecto abierto) ---
+*.lck
+~*.lck
+
+# --- Ajustes locales de cada usuario/PC ---
+# (capas visibles, zoom, ventanas abiertas... no aportan nada al repo)
+*.kicad_prl
+
+# --- Caché de huellas (se regenera solo) ---
+fp-info-cache
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# NOTA: los Gerbers en fabricacion/ SÍ se suben a propósito,
+# así cada ejercicio queda listo para mandar a fabricar.
